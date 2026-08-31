@@ -1,0 +1,2079 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+    <title>Taekwondo Marchtrenk | Stärke. Disziplin. Gemeinschaft.</title>
+
+    <meta name="description" content="Taekwondo Marchtrenk – Training für Kinder, Jugendliche und Erwachsene.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --blue: #ffffff;
+            --blue2: #d9d9d9;
+            --dark: #000000;
+            --dark2: #111111;
+            --dark3: #1a1a1a;
+            --white: #ffffff;
+            --gray: #b5b5b5;
+            --light: #f3f3f3;
+            --green: #ffffff;
+        }
+
+        body {
+            font-family: "Inter", Arial, sans-serif;
+            background: #000000;
+            color: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-text-size-adjust: 100%;
+            text-rendering: optimizeLegibility;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        button,
+        a {
+            -webkit-tap-highlight-color: transparent;
+            touch-action: manipulation;
+        }
+
+        /* =========================
+           NAVIGATION
+        ========================= */
+
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background: rgba(0, 0, 0, 0.86);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(255,255,255,0.14);
+        }
+
+        nav {
+            position: relative;
+            max-width: 1250px;
+            height: 78px;
+            margin: auto;
+            padding: 0 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .brand-logo {
+            display: block;
+            width: 54px;
+            height: auto;
+            object-fit: contain;
+            transition: transform .2s ease;
+            margin-left: -18px;
+            margin-top: 0;
+            padding: 0;
+            vertical-align: top;
+        }
+
+        .brand-logo:hover {
+            transform: translateY(-2px);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            font-weight: 600;
+            color: #dce4ed;
+            transition: .25s;
+        }
+
+        .nav-links a:hover {
+            color: var(--blue2);
+        }
+
+        .nav-button {
+            padding: 12px 19px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #ffffff, #d4d4d4);
+            color: #000000 !important;
+            box-shadow: 0 12px 30px rgba(255, 255, 255, 0.14);
+        }
+
+        .menu {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+            line-height: 1;
+            user-select: none;
+            z-index: 20;
+        }
+
+        /* =========================
+           HERO
+        ========================= */
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 75% 40%, rgba(255,255,255,.12), transparent 30%),
+                radial-gradient(circle at 20% 80%, rgba(255,255,255,.08), transparent 30%),
+                linear-gradient(120deg, #000000, #111111);
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            right: -250px;
+            top: 100px;
+            border-radius: 50%;
+            background: rgba(255,255,255,.09);
+            filter: blur(100px);
+        }
+
+        .hero-content {
+            max-width: 1250px;
+            width: 100%;
+            margin: auto;
+            padding: 150px 25px 80px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 14px;
+            border-radius: 50px;
+            background: rgba(255,255,255,.06);
+            border: 1px solid rgba(255,255,255,.18);
+            color: #f0f0f0;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .5px;
+            margin-bottom: 25px;
+        }
+
+        .badge-dot {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--green);
+            box-shadow: 0 0 12px var(--green);
+        }
+
+        h1 {
+            font-size: clamp(50px, 8vw, 95px);
+            line-height: .95;
+            letter-spacing: -5px;
+            max-width: 900px;
+            margin-bottom: 30px;
+        }
+
+        h1 span {
+            background: linear-gradient(90deg, white, #d9d9d9);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-description {
+            max-width: 650px;
+            color: #a8b5c5;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px 23px;
+            border-radius: 13px;
+            font-size: 14px;
+            font-weight: 800;
+            transition: .25s;
+        }
+
+        .button-primary {
+            background: linear-gradient(135deg, #ffffff, #d9d9d9);
+            color: #000000;
+            box-shadow: 0 12px 35px rgba(255,255,255,.18);
+        }
+
+        .button-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 18px 45px rgba(255,255,255,.22);
+        }
+
+        .button-secondary {
+            background: rgba(255,255,255,.04);
+            border: 1px solid rgba(255,255,255,.14);
+            color: white;
+        }
+
+        .button-secondary:hover {
+            background: rgba(255,255,255,.09);
+        }
+
+        .stats {
+            display: flex;
+            gap: 55px;
+            margin-top: 70px;
+        }
+
+        .stat-number {
+            font-size: 28px;
+            font-weight: 900;
+        }
+
+        .stat-text {
+            color: #a3a3a4;
+            font-size: 12px;
+        }
+
+        /* =========================
+           GENERAL
+        ========================= */
+
+        section {
+            padding: 110px 25px;
+        }
+
+        .container {
+            max-width: 1250px;
+            margin: auto;
+        }
+
+        .label {
+            color: var(--blue2);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 11px;
+            font-weight: 900;
+            margin-bottom: 12px;
+        }
+
+        .title {
+            font-size: clamp(38px, 5vw, 58px);
+            line-height: 1;
+            letter-spacing: -3px;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            max-width: 650px;
+            color: var(--gray);
+            margin-bottom: 45px;
+        }
+
+        /* =========================
+           ANGEBOT
+        ========================= */
+
+        .offer {
+            background: #000000;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .card {
+            background: linear-gradient(145deg, #111111, #050505);
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 22px;
+            padding: 28px;
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255,255,255,.35);
+            box-shadow: 0 20px 60px rgba(255,255,255,.08);
+        }
+
+        .card-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 14px;
+            background: rgba(255,255,255,.08);
+            display: grid;
+            place-items: center;
+            font-size: 23px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #e4e4e4;
+            font-size: 14px;
+        }
+
+        /* =========================
+           VEREIN
+        ========================= */
+
+        .about {
+            background: #ffffff;
+            color: #000000;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .about .description {
+            color: #4d4d4d;
+        }
+
+        .about-box {
+            background: #f5f5f5;
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 20px 60px rgba(0,0,0,.08);
+            border: 1px solid rgba(0,0,0,.08);
+        }
+
+        .about-box h3 {
+            font-size: 26px;
+            margin-bottom: 15px;
+            color: #000000;
+        }
+
+        .about-box p {
+            color: #000000;
+        }
+
+        .values {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .value {
+            background: #eaeaea;
+            border-radius: 12px;
+            padding: 15px;
+            font-size: 14px;
+            font-weight: 800;
+            color: #000000;
+        }
+
+        /* =========================
+           TRAINING
+        ========================= */
+
+        .training {
+            background: #000000;
+        }
+
+        .training-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .training-card {
+            background: #111111;
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 20px;
+            padding: 25px;
+        }
+
+        .training-card h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .training-age {
+            color: #d4d4d4;
+            font-size: 12px;
+            margin-bottom: 20px;
+        }
+
+        .training-time {
+            display: flex;
+            justify-content: space-between;
+            border-top: 1px solid rgba(255,255,255,.12);
+            padding: 13px 0;
+            font-size: 13px;
+        }
+
+        .training-time strong {
+            color: #ffffff;
+        }
+
+        .location {
+            color: #d0d0d0;
+            font-size: 11px;
+            margin-top: 5px;
+        }
+
+        .map-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            margin-top: 15px;
+            padding: 10px 13px;
+            border-radius: 10px;
+            background: rgba(8,124,255,.10);
+            border: 1px solid rgba(168, 168, 168, 0.25);
+            color: #5f5f5f;
+            font-size: 12px;
+            font-weight: 800;
+            transition: .25s;
+        }
+
+        .map-link:hover {
+            background: rgba(186, 186, 186, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* =========================
+           NEWS
+        ========================= */
+
+        .news {
+            background: #ffffff;
+            color: #000000;
+        }
+
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .news-card {
+            background: #f6f6f6;
+            border-radius: 22px;
+            overflow: hidden;
+            box-shadow: 0 15px 45px rgba(0,0,0,.08);
+            transition: .3s;
+            border: 1px solid rgba(0,0,0,.06);
+        }
+
+        .news-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .news-image {
+            height: 190px;
+            display: grid;
+            place-items: center;
+            font-size: 60px;
+            background:
+                linear-gradient(135deg, #d9d9d9, #8b8b8b);
+        }
+
+        .news-content {
+            padding: 25px;
+        }
+
+        .news-date {
+            color: #3f3f3f;
+            font-size: 10px;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+
+        .news-content h3 {
+            font-size: 19px;
+            margin: 8px 0;
+            color: #000000;
+        }
+
+        .news-content p {
+            color: #3d3d3d;
+            font-size: 13px;
+        }
+
+        /* =========================
+           FAQ
+        ========================= */
+
+        .faq {
+            background: #0b0b0b;
+            border-top: 1px solid rgba(255,255,255,.08);
+            border-bottom: 1px solid rgba(255,255,255,.08);
+        }
+
+        .faq-wrap {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: rgba(255,255,255,.02);
+            border: 1px solid rgba(255,255,255,.08);
+            border-radius: 18px;
+            overflow: hidden;
+            margin-bottom: 14px;
+            transition: .25s ease;
+        }
+
+        .faq-item:hover {
+            border-color: rgba(255,255,255,.2);
+            transform: translateY(-2px);
+        }
+
+        .faq-question {
+            width: 100%;
+            background: transparent;
+            border: none;
+            color: #ffffff;
+            text-align: left;
+            padding: 22px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .faq-question span:first-child {
+            max-width: 90%;
+        }
+
+        .faq-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(255,255,255,.08);
+            font-size: 22px;
+            line-height: 1;
+            transition: transform .25s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease, padding 0.35s ease;
+            padding: 0 24px;
+            color: #d5d5d5;
+            font-size: 14px;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 180px;
+            padding: 0 24px 22px;
+        }
+
+        /* =========================
+           JOURNEY
+        ========================= */
+
+        .journey {
+            background: linear-gradient(180deg, #0b0b0b 0%, #000000 100%);
+        }
+
+        .journey-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .journey-card {
+            position: relative;
+            background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 22px;
+            padding: 28px 24px;
+            overflow: hidden;
+            transition: .3s ease;
+        }
+
+        .journey-card::before {
+            content: "";
+            position: absolute;
+            inset: 0 auto auto 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, #ffffff, #d9d9d9, rgba(255,255,255,0));
+        }
+
+        .journey-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255,255,255,0.22);
+            box-shadow: 0 20px 50px rgba(255,255,255,0.06);
+        }
+
+        .journey-step {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background: rgba(255,255,255,0.06);
+            color: #ffffff;
+            font-weight: 900;
+            margin-bottom: 18px;
+        }
+
+        .journey-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .journey-card p {
+            color: #d8d8d8;
+            font-size: 14px;
+        }
+
+        .journey-badge {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.08);
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #f5f5f5;
+            font-weight: 800;
+        }
+
+        /* =========================
+           CTA
+        ========================= */
+
+        .cta {
+            text-align: center;
+            background:
+                radial-gradient(circle at 80% 50%, rgba(255,255,255,.10), transparent 30%),
+                linear-gradient(135deg, #ffffff, #d9d9d9);
+            color: #000000;
+        }
+
+        .cta h2 {
+            font-size: clamp(40px, 6vw, 65px);
+            line-height: .95;
+            letter-spacing: -3px;
+            margin-bottom: 20px;
+            color: #000000;
+        }
+
+        .cta p {
+            max-width: 600px;
+            margin: auto auto 30px;
+            color: #1b1b1b;
+        }
+
+        .cta .button {
+            background: black;
+            color: white;
+        }
+
+        /* =========================
+           KONTAKT
+        ========================= */
+
+        .contact {
+            background: #000000;
+        }
+
+        .contact .cards {
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        /* =========================
+           DOKUMENTE
+        ========================= */
+
+        .documents {
+            background: #000000;
+        }
+
+        .documents-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+
+        .document-card {
+            background: linear-gradient(145deg, #111111, #040404);
+            border: 1px solid rgba(255,255,255,.12);
+            border-radius: 20px;
+            padding: 25px;
+            transition: .3s;
+        }
+
+        .document-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(255,255,255,.35);
+        }
+
+        .document-icon {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .document-card h3 {
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .document-card p {
+            color: #d0d0d0;
+            font-size: 13px;
+            margin-bottom: 18px;
+        }
+
+        .document-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background: #030507;
+            padding: 65px 25px 30px;
+        }
+
+        .footer-grid {
+            max-width: 1250px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 50px;
+            padding-bottom: 50px;
+        }
+
+        footer h3 {
+            margin-bottom: 15px;
+        }
+
+        footer p,
+        footer a {
+            color: #778395;
+            font-size: 13px;
+        }
+
+        footer a {
+            display: block;
+            margin-bottom: 9px;
+        }
+
+        footer a:hover {
+            color: var(--blue2);
+        }
+
+        .footer-bottom {
+            max-width: 1250px;
+            margin: auto;
+            padding-top: 25px;
+            border-top: 1px solid rgba(255,255,255,.08);
+            display: flex;
+            justify-content: space-between;
+            color: #5d6876;
+            font-size: 11px;
+        }
+
+        .footer-bottom a {
+            display: inline;
+            margin: 0;
+        }
+
+        /* =========================
+           MOBILE
+        ========================= */
+
+        @media(max-width: 1000px) {
+
+            .cards,
+            .contact .cards {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .documents-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .training-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .news-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media(max-width: 900px) {
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 78px;
+                left: 0;
+                width: 100%;
+                padding: 25px;
+                background: rgba(8, 12, 18, 0.98);
+                border-bottom: 1px solid rgba(255,255,255,0.08);
+                flex-direction: column;
+                align-items: flex-start;
+                z-index: 15;
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .menu {
+                display: block;
+            }
+        }
+
+        @media(max-width: 600px) {
+
+            nav {
+                height: 70px;
+                padding: 0 18px;
+            }
+
+            .brand-logo {
+                width: 46px;
+                margin-left: -10px;
+            }
+
+            .hero-content {
+                padding-top: 130px;
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+
+            h1 {
+                font-size: clamp(42px, 12vw, 58px);
+                letter-spacing: -2px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .button {
+                width: 100%;
+                padding: 16px 18px;
+                font-size: 15px;
+            }
+
+            .stats {
+                gap: 18px 26px;
+                flex-wrap: wrap;
+                margin-top: 50px;
+            }
+
+            .stat-number {
+                font-size: 24px;
+            }
+
+            section {
+                padding: 75px 20px;
+            }
+
+            .cards,
+            .contact .cards,
+            .training-grid,
+            .news-grid,
+            .documents-grid,
+            .journey-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .card,
+            .training-card,
+            .document-card,
+            .journey-card {
+                padding: 22px 18px;
+            }
+
+            .values {
+                grid-template-columns: 1fr;
+            }
+
+            .faq-question {
+                padding: 18px 16px;
+                font-size: 15px;
+                gap: 12px;
+            }
+
+            .faq-answer {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+
+            .faq-item.active .faq-answer {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 10px;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header>
+    <nav>
+
+        <a href="#home" aria-label="Taekwondo Marchtrenk Startseite" style="display:flex; align-items:center; justify-content:flex-start; margin:0; padding:0; line-height:0; height:40px;">
+            <img
+                src="download.png"
+                alt="Taekwondo Marchtrenk Logo"
+                class="brand-logo"
+            >
+        </a>
+
+        <div class="menu"
+             onclick="toggleMenu()"
+             aria-label="Menü öffnen"
+             aria-expanded="false">
+            ☰
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Startseite</a></li>
+            <li><a href="#verein">Verein</a></li>
+            <li><a href="#training">Training</a></li>
+            <li><a href="#news">News</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+            <li><a href="#dokumente">Dokumente</a></li>
+            <li>
+                <a href="#probetraining" class="nav-button">
+                    Probetraining
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="badge">
+            <span class="badge-dot"></span>
+            TAEKWONDO ASKÖ MARCHTRENK
+        </div>
+
+        <h1>
+            Stärke beginnt
+            <br>
+            <span>mit dir.</span>
+        </h1>
+
+        <p class="hero-description">
+            Taekwondo für Kinder, Jugendliche und Erwachsene.
+            Gemeinsam trainieren, wachsen und über sich hinauswachsen –
+            mitten in Marchtrenk.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#probetraining" class="button button-primary">
+                🥋 Probetraining
+            </a>
+
+            <a href="#training" class="button button-secondary">
+                Trainingszeiten →
+            </a>
+
+        </div>
+
+        <div class="stats">
+
+            <div>
+                <div class="stat-number">30+</div>
+                <div class="stat-text">Jahre Verein</div>
+            </div>
+
+            <div>
+                <div class="stat-number">100%</div>
+                <div class="stat-text">Teamgeist</div>
+            </div>
+
+            <div>
+                <div class="stat-number">∞</div>
+                <div class="stat-text">Entwicklung</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ANGEBOT
+========================= -->
+
+<section class="offer">
+
+    <div class="container">
+
+        <div class="label">Unser Angebot</div>
+
+        <h2 class="title">
+            Taekwondo für
+            <span style="color:#ffffff;">jeden.</span>
+        </h2>
+
+        <p class="description">
+            Egal ob du gerade erst anfängst oder bereits Erfahrung hast –
+            bei uns findest du deinen Platz auf der Matte.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="card-icon">🧒</div>
+                <h3>Kinder</h3>
+                <p>
+                    Bewegung, Koordination, Selbstvertrauen und Disziplin
+                    spielerisch entwickeln.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Jugendliche</h3>
+                <p>
+                    Fitness, Technik, Selbstverteidigung und sportliche
+                    Weiterentwicklung.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🥋</div>
+                <h3>Erwachsene</h3>
+                <p>
+                    Fit bleiben, Taekwondo lernen und gemeinsam trainieren.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🏆</div>
+                <h3>Leistungssport</h3>
+                <p>
+                    Kyorugi und Poomsae für Sportler mit Wettkampfambitionen.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     VEREIN
+========================= -->
+
+<section class="about" id="verein">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+            <div>
+
+                <div class="label">Unser Verein</div>
+
+                <h2 class="title">
+                    Mehr als nur
+                    <span style="color:#ffffff;">Sport.</span>
+                </h2>
+
+                <p class="description">
+                    Taekwondo verbindet körperliche Fitness mit Werten wie
+                    Respekt, Fairness, Disziplin und Teamgeist.
+                    Genau diese Werte wollen wir in unserem Verein leben.
+                </p>
+
+                <a href="#kontakt" class="button button-primary">
+                    Mehr über uns →
+                </a>
+
+            </div>
+
+            <div class="about-box">
+
+                <h3>Unsere Werte</h3>
+
+                <p>
+                    Jeder soll die Möglichkeit bekommen, Taekwondo
+                    entsprechend den eigenen Fähigkeiten und Zielen
+                    auszuüben.
+                </p>
+
+                <div class="values">
+
+                    <div class="value">🤝 Respekt</div>
+                    <div class="value">💪 Disziplin</div>
+                    <div class="value">🏆 Fairness</div>
+                    <div class="value">❤️ Gemeinschaft</div>
+                    <div class="value">⚡ Motivation</div>
+                    <div class="value">🧠 Selbstvertrauen</div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TRAINING
+========================= -->
+
+<section class="training" id="training">
+
+    <div class="container">
+
+        <div class="label">Trainingsplan</div>
+
+        <h2 class="title">
+            Komm auf
+            <span style="color:#d9d9d9;">die Matte.</span>
+        </h2>
+
+        <p class="description">
+            Unsere Trainingszeiten während der regulären Schulzeiten.
+        </p>
+
+        <div class="training-grid">
+
+            <div class="training-card">
+
+                <h3>🧒 Kleinkinder</h3>
+
+                <div class="training-age">
+                    ca. 6–8 Jahre
+                </div>
+
+                <div class="training-time">
+                    <span>Montag</span>
+                    <strong>17:00–18:00</strong>
+                </div>
+
+                <div class="training-time">
+                    <span>Donnerstag</span>
+                    <strong>17:00–18:00</strong>
+                </div>
+
+                <div class="location">
+                    Dreifachturnhalle Marchtrenk
+                </div>
+
+                <a
+                    class="map-link"
+                    href="https://www.google.com/maps/search/?api=1&query=Dreifachturnhalle+Marchtrenk"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    📍 Google Maps öffnen →
+                </a>
+
+            </div>
+
+
+            <div class="training-card">
+
+                <h3>👦 Kinder</h3>
+
+                <div class="training-age">
+                    ca. 8–12 Jahre
+                </div>
+
+                <div class="training-time">
+                    <span>Montag</span>
+                    <strong>18:00–19:30</strong>
+                </div>
+
+                <div class="training-time">
+                    <span>Dienstag</span>
+                    <strong>17:00–18:15</strong>
+                </div>
+
+                <div class="training-time">
+                    <span>Donnerstag</span>
+                    <strong>18:00–19:30</strong>
+                </div>
+
+                <div class="location">
+                    Dreifachturnhalle Marchtrenk
+                </div>
+
+                <a
+                    class="map-link"
+                    href="https://www.google.com/maps/search/?api=1&query=Dreifachturnhalle+Marchtrenk"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    📍 Google Maps öffnen →
+                </a>
+
+            </div>
+
+
+            <div class="training-card">
+
+                <h3>🧑 Erwachsene</h3>
+
+                <div class="training-age">
+                    ab ca. 12 Jahre
+                </div>
+
+                <div class="training-time">
+                    <span>Montag</span>
+                    <strong>18:00–19:30</strong>
+                </div>
+
+                <div class="training-time">
+                    <span>Donnerstag</span>
+                    <strong>19:00–20:30</strong>
+                </div>
+
+                <div class="location">
+                    Dreifachturnhalle Marchtrenk
+                </div>
+
+                <a
+                    class="map-link"
+                    href="https://www.google.com/maps/search/?api=1&query=Dreifachturnhalle+Marchtrenk"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    📍 Google Maps öffnen →
+                </a>
+
+            </div>
+
+
+            <div class="training-card">
+
+                <h3>🥊 Kyorugi</h3>
+
+                <div class="training-age">
+                    Wettkampftraining
+                </div>
+
+                <div class="training-time">
+                    <span>Dienstag</span>
+                    <strong>18:30–20:00</strong>
+                </div>
+
+                <div class="location">
+                    Dreifachturnhalle Marchtrenk
+                </div>
+
+                <a
+                    class="map-link"
+                    href="https://www.google.com/maps/search/?api=1&query=Dreifachturnhalle+Marchtrenk"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    📍 Google Maps öffnen →
+                </a>
+
+            </div>
+
+
+            <div class="training-card">
+
+                <h3>👊 Kinder-Kyorugi</h3>
+
+                <div class="training-age">
+                    Nachwuchs
+                </div>
+
+                <div class="training-time">
+                    <span>Dienstag</span>
+                    <strong>18:30–20:00</strong>
+                </div>
+
+                <div class="location">
+                    Dreifachturnhalle Marchtrenk
+                </div>
+
+                <a
+                    class="map-link"
+                    href="https://www.google.com/maps/search/?api=1&query=Dreifachturnhalle+Marchtrenk"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    📍 Google Maps öffnen →
+                </a>
+
+            </div>
+
+
+            <div class="training-card">
+
+                <h3>🥋 Poomsae</h3>
+
+                <div class="training-age">
+                    Technik & Formen
+                </div>
+
+                <div class="training-time">
+                    <span>Dienstag</span>
+                    <strong>18:30–20:00</strong>
+                </div>
+
+                <div class="training-time">
+                    <span>Mittwoch</span>
+                    <strong>18:00–20:00</strong>
+                </div>
+
+                <div class="location">
+                    Volkschule 1 Marchtrenk
+                </div>
+
+                <a
+                    class="map-link"
+                    href="https://maps.app.goo.gl/TGZt45hUkv37Ndfk6"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    📍 Google Maps öffnen →
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     NEWS
+========================= -->
+
+<section class="news" id="news">
+
+    <div class="container">
+
+        <div class="label">Aktuelles</div>
+
+        <h2 class="title">
+            News &
+            <span style="color:#ffffff;">Erfolge.</span>
+        </h2>
+
+        <p class="description">
+            Turniere, Prüfungen, Trainingslager und Neuigkeiten aus
+            unserem Vereinsleben.
+        </p>
+
+        <div class="news-grid">
+
+            <article class="news-card">
+
+                <div class="news-image">
+                    🥋
+                </div>
+
+                <div class="news-content">
+
+                    <div class="news-date">
+                        Neuigkeiten
+                    </div>
+
+                    <h3>
+                        Training & Vereinsleben
+                    </h3>
+
+                    <p>
+                        Aktuelle Informationen rund um unser Training,
+                        unsere Sportler und den Verein.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="news-card">
+
+                <div class="news-image">
+                    🏆
+                </div>
+
+                <div class="news-content">
+
+                    <div class="news-date">
+                        Wettkampf
+                    </div>
+
+                    <h3>
+                        Unsere Erfolge
+                    </h3>
+
+                    <p>
+                        Unsere Sportler stellen sich regelmäßig neuen
+                        Herausforderungen bei Turnieren.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="news-card">
+
+                <div class="news-image">
+                    🎓
+                </div>
+
+                <div class="news-content">
+
+                    <div class="news-date">
+                        Prüfungen
+                    </div>
+
+                    <h3>
+                        Gürtelprüfungen
+                    </h3>
+
+                    <p>
+                        Schritt für Schritt zum nächsten Gürtel und
+                        zur nächsten persönlichen Herausforderung.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FAQ
+========================= -->
+
+<section class="faq">
+
+    <div class="container">
+
+        <div class="label">Mehr Klarheit</div>
+
+        <h2 class="title">
+            Häufige Fragen
+            <span style="color:#d9d9d9;">vor dem ersten Training.</span>
+        </h2>
+
+        <div class="faq-wrap">
+
+            <div class="faq-item active">
+                <button class="faq-question" type="button">
+                    <span>Muss ich bereits Erfahrung im Taekwondo haben?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    Nein. Für Anfänger gibt es eine passende Einführung und ein entspannter Einstieg in die Technik, Disziplin und Grundbewegungen.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span>Ist ein Probetraining kostenlos?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    Ja. Ein Probetraining ist für neue Mitglieder unverbindlich und dient dazu, dich kennenzulernen und den passenden Trainingsbereich zu finden.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span>Wie sieht ein normales Training aus?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    Die Stunde besteht meist aus Aufwärmen, Technik, Partnerübungen, Kondition und abschließender Auswertung. Alles wird altersgerecht und sicher aufgebaut.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    <span>Welche Kleidung brauche ich?</span>
+                    <span class="faq-toggle">+</span>
+                </button>
+                <div class="faq-answer">
+                    Für das erste Training reichen bequeme Sportkleidung und Sportschuhe. Beim späteren Training empfehlen wir passende Taekwondo-Ausrüstung.
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     JOURNEY
+========================= -->
+
+<section class="journey">
+
+    <div class="container">
+
+        <div class="label">Dein Weg</div>
+
+        <h2 class="title">
+            So wächst man
+            <span style="color:#d9d9d9;">im Verein.</span>
+        </h2>
+
+        <p class="description">
+            Von den ersten Schritten bis zum Selbstvertrauen auf der Matte –
+            jede Phase ist bewusst aufgebaut und mit Herz begleitet.
+        </p>
+
+        <div class="journey-grid">
+
+            <div class="journey-card">
+                <div class="journey-step">01</div>
+                <h3>Ankommen</h3>
+                <p>
+                    Wir helfen dir, dich sicher zu fühlen: mit freundlicher Begleitung,
+                    positiver Energie und einem entspannten Einstieg ins Training.
+                </p>
+                <div class="journey-badge">Einfach starten</div>
+            </div>
+
+            <div class="journey-card">
+                <div class="journey-step">02</div>
+                <h3>Trainieren</h3>
+                <p>
+                    Technik, Kondition, Konzentration und Teamgeist werden jeden Tag
+                    gezielt aufgebaut – immer mit Spaß und respektvollem Umgang.
+                </p>
+                <div class="journey-badge">Stark werden</div>
+            </div>
+
+            <div class="journey-card">
+                <div class="journey-step">03</div>
+                <h3>Wachsen</h3>
+                <p>
+                    Aus kleinen Fortschritten entstehen große Erfolge: Selbstvertrauen,
+                    Disziplin und ein starkes Gefühl von Gemeinschaft.
+                </p>
+                <div class="journey-badge">Mehr erreichen</div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     PROBETRAINING
+========================= -->
+
+<section class="cta" id="probetraining">
+
+    <div class="container">
+
+        <h2>
+            Bereit für<br>
+            deinen ersten Schritt?
+        </h2>
+
+        <p>
+            Komm zu einem unverbindlichen Probetraining und lerne
+            unser Team kennen. Vorkenntnisse sind nicht notwendig.
+        </p>
+
+        <a href="#kontakt" class="button">
+            🥋 Probetraining anfragen
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     KONTAKT
+========================= -->
+
+<section class="contact" id="kontakt">
+
+    <div class="container">
+
+        <div class="label">Kontakt</div>
+
+        <h2 class="title">
+            Wir sehen uns
+            <span style="color:#ffffff;">auf der Matte.</span>
+        </h2>
+
+        <p class="description">
+            Du hast Fragen zum Training oder möchtest ein Probetraining
+            vereinbaren? Schreib uns einfach.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <div class="card-icon">
+                    ✉️
+                </div>
+
+                <h3>
+                    E-Mail
+                </h3>
+
+                <p>
+                    office@taekwondo-marchtrenk.at
+                </p>
+
+                <a
+                    href="mailto:office@taekwondo-marchtrenk.at"
+                    class="map-link">
+                    ✉️ E-Mail schreiben
+                </a>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="card-icon">
+                    📞
+                </div>
+
+                <h3>
+                    Telefon
+                </h3>
+
+                <p>
+                    0676 / 311 03 48
+                </p>
+
+                <a
+                    href="tel:+436763110348"
+                    class="map-link">
+                    📞 Jetzt anrufen
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     DOKUMENTE
+========================= -->
+
+<section class="documents" id="dokumente">
+
+    <div class="container">
+
+        <div class="label">Downloads & Informationen</div>
+
+        <h2 class="title">
+            Alle Informationen
+            <span style="color:#d9d9d9;">zu der Prüfung:</span>
+        </h2>
+
+        <p class="description">
+            Hier findest du wichtige Informationen rund um Taekwondo,
+            Prüfungen und unseren Verein.
+        </p>
+
+        <div class="documents-grid">
+
+            <div class="document-card">
+
+                <div class="document-icon">
+                    📖
+                </div>
+
+                <h3>
+                    Taekwondo Theorie
+                </h3>
+
+                <p>
+                    Grundlagen und theoretisches Wissen
+                    rund um Taekwondo.
+                </p>
+
+                <a
+                    href="https://www.taekwondo-marchtrenk.at/training/Theorie.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="document-link">
+                    PDF öffnen →
+                </a>
+
+            </div>
+
+
+            <div class="document-card">
+
+                <div class="document-icon">
+                    🥋
+                </div>
+
+                <h3>
+                    Prüfungsprogramm
+                </h3>
+
+                <p>
+                    Informationen und Anforderungen
+                    für die Gürtelprüfungen.
+                </p>
+
+                <a
+                    href="https://www.taekwondo-marchtrenk.at/training/Pruefungsprogramm.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="document-link">
+                    PDF öffnen →
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div>
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    🥋
+                </div>
+
+                <div class="logo-text">
+                    TAEKWONDO
+                    <span class="logo-small">
+                        MARCHTRENK
+                    </span>
+                </div>
+
+            </div>
+
+            <p style="margin-top:20px; max-width:350px;">
+                Stärke. Disziplin. Gemeinschaft.
+                Taekwondo ASKÖ Marchtrenk.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Navigation
+            </h3>
+
+            <a href="#home">
+                Startseite
+            </a>
+
+            <a href="#verein">
+                Verein
+            </a>
+
+            <a href="#training">
+                Training
+            </a>
+
+            <a href="#news">
+                News
+            </a>
+
+            <a href="#kontakt">
+                Kontakt
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Informationen
+            </h3>
+
+            <a
+                href="https://www.taekwondo-marchtrenk.at/training/Theorie.pdf"
+                target="_blank"
+                rel="noopener noreferrer">
+                Theorie
+            </a>
+
+            <a
+                href="https://www.taekwondo-marchtrenk.at/training/Pruefungsprogramm.pdf"
+                target="_blank"
+                rel="noopener noreferrer">
+                Prüfungsprogramm
+            </a>
+
+            <a href="#probetraining">
+                Probetraining
+            </a>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Kontakt
+            </h3>
+
+            <p>
+                Marchtrenk<br>
+                Oberösterreich
+            </p>
+
+            <p>
+                0676 / 311 03 48
+            </p>
+
+            <p>
+                office@taekwondo-marchtrenk.at
+            </p>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=Dreifachturnhalle+Marchtrenk"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="color:#d9d9d9; margin-top:12px;">
+                📍 Google Maps
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <span>
+            © 2026 Taekwondo ASKÖ Marchtrenk
+        </span>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
+<script>
+
+    function toggleMenu() {
+
+        const nav = document.getElementById("navLinks");
+        const menu = document.querySelector(".menu");
+
+        const isOpen = nav.classList.toggle("active");
+
+        menu.setAttribute(
+            "aria-expanded",
+            isOpen ? "true" : "false"
+        );
+    }
+
+
+    document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+        link.addEventListener("click", function() {
+
+            const nav = document.getElementById("navLinks");
+            const menu = document.querySelector(".menu");
+
+            nav.classList.remove("active");
+
+            menu.setAttribute(
+                "aria-expanded",
+                "false"
+            );
+
+        });
+
+    });
+
+
+    document.querySelectorAll(".faq-question").forEach(function(button) {
+
+        button.addEventListener("click", function() {
+
+            const item = button.parentElement;
+            const isOpen = item.classList.contains("active");
+
+            document.querySelectorAll(".faq-item").forEach(function(faqItem) {
+                faqItem.classList.remove("active");
+            });
+
+            if (!isOpen) {
+                item.classList.add("active");
+            }
+
+        });
+
+    });
+
+
+    window.addEventListener("resize", function() {
+
+        if (window.innerWidth > 900) {
+
+            const nav = document.getElementById("navLinks");
+            const menu = document.querySelector(".menu");
+
+            nav.classList.remove("active");
+
+            menu.setAttribute(
+                "aria-expanded",
+                "false"
+            );
+
+        }
+
+    });
+
+</script>
+
+</body>
+</html>
